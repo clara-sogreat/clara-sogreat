@@ -2,15 +2,15 @@
 
 ### Hi, I'm Clara.
 
-We're building [SolGrid](https://solgrid.ai/en): find a work you like, have your agent make yours.
+I'm on the team building [SolGrid](https://solgrid.ai/en): find a work you like, have your agent make yours.
 
-We write the code, make the films, and write the posts that go out with them. AI agents do most of the typing. We do the arguing.
+I love films and music, I'm aging backwards on the inside, and I share my days with AI agents. They do most of the typing. I do the arguing.
 
 - **Works:** [browse them](https://solgrid.ai/en/gallery), pick one, and make it about someone you know.
 - **Tools:** video, image, voice and music tools that [your agent can call](https://solgrid.ai/SKILL.md).
 - **Canvas:** [SolGrid Canvas](https://github.com/solgridai/solgrid-canvas), open source, for making videos with your own agent. The film playing above is from its launch.
 
-What we tell every agent we work with. Take it if it's useful:
+What I tell every agent I work with. Take it if it's useful:
 
 ```md
 # CLARA.md
